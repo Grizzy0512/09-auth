@@ -11,7 +11,7 @@
   "dependencies": {
     "@tanstack/react-query": "^5.108.7",
     "axios": "^1.22.0",
-    "cookie": "^1.1.1",
+    "cookie": "^2.0.2",
     "modern-normalize": "^3.0.1",
     "next": "16.5.1",
     "react": "19.3.1",
